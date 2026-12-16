@@ -117,62 +117,71 @@
     and delivering practical technology solutions.
   </p>
 
-  <div class="skill-grid">
+  <div class="skill-carousel" id="skill-carousel" tabindex="0" aria-label="Forward deployed engineering skills carousel">
+    <div class="skill-stage" id="skill-stage">
 
-    <article class="skill-card">
-      <span class="card-index">01</span>
-      <h3>Problem Solving</h3>
-      <p>
-        Understanding business challenges and converting
-        them into technical solutions.
-      </p>
-    </article>
+      <article class="skill-card" data-index="0">
+        <span class="skill-index">01 / DISCOVERY</span>
+        <span class="skill-symbol" aria-hidden="true">⌕</span>
+        <div>
+          <h3>Problem Solving</h3>
+          <p>Understanding business challenges and converting them into technical solutions.</p>
+        </div>
+      </article>
 
-    <article class="skill-card">
-      <span class="card-index">02</span>
-      <h3>Rapid Prototyping</h3>
-      <p>
-        Creating prototypes, MVP applications and
-        improving products through feedback.
-      </p>
-    </article>
+      <article class="skill-card" data-index="1">
+        <span class="skill-index">02 / BUILD</span>
+        <span class="skill-symbol" aria-hidden="true">◈</span>
+        <div>
+          <h3>Rapid Prototyping</h3>
+          <p>Creating prototypes and MVP applications, then improving them through feedback.</p>
+        </div>
+      </article>
 
-    <article class="skill-card">
-      <span class="card-index">03</span>
-      <h3>API Integration</h3>
-      <p>
-        Working with REST APIs, JSON data and
-        frontend-backend communication.
-      </p>
-    </article>
+      <article class="skill-card" data-index="2">
+        <span class="skill-index">03 / INTEGRATION</span>
+        <span class="skill-symbol" aria-hidden="true">{ }</span>
+        <div>
+          <h3>API Integration</h3>
+          <p>Working with REST APIs, JSON data and frontend-backend communication.</p>
+        </div>
+      </article>
 
-    <article class="skill-card">
-      <span class="card-index">04</span>
-      <h3>Technical Communication</h3>
-      <p>
-        Understanding user requirements and communicating
-        technical ideas clearly.
-      </p>
-    </article>
+      <article class="skill-card" data-index="3">
+        <span class="skill-index">04 / COLLABORATION</span>
+        <span class="skill-symbol" aria-hidden="true">↗</span>
+        <div>
+          <h3>Technical Communication</h3>
+          <p>Understanding user requirements and communicating technical ideas clearly.</p>
+        </div>
+      </article>
 
-    <article class="skill-card">
-      <span class="card-index">05</span>
-      <h3>Debugging</h3>
-      <p>
-        Identifying application issues, troubleshooting
-        and improving software quality.
-      </p>
-    </article>
+      <article class="skill-card" data-index="4">
+        <span class="skill-index">05 / QUALITY</span>
+        <span class="skill-symbol" aria-hidden="true">⌁</span>
+        <div>
+          <h3>Debugging</h3>
+          <p>Identifying application issues, troubleshooting and improving software quality.</p>
+        </div>
+      </article>
 
-    <article class="skill-card">
-      <span class="card-index">06</span>
-      <h3>Application Development</h3>
-      <p>
-        Developing responsive web applications and
-        practical digital solutions.
-      </p>
-    </article>
+      <article class="skill-card" data-index="5">
+        <span class="skill-index">06 / DELIVERY</span>
+        <span class="skill-symbol" aria-hidden="true">⌘</span>
+        <div>
+          <h3>Application Development</h3>
+          <p>Developing responsive web applications and practical digital solutions.</p>
+        </div>
+      </article>
 
+    </div>
+
+    <div class="skill-controls" role="group" aria-label="Skill carousel controls">
+      <button type="button" class="skill-nav-btn" id="skill-prev" aria-label="Previous skill">←</button>
+      <span class="skill-counter" id="skill-counter" aria-live="polite">01 / 06</span>
+      <button type="button" class="skill-nav-btn" id="skill-next" aria-label="Next skill">→</button>
+    </div>
+    <p class="skill-helper">Drag to explore or use ← → keys</p>
   </div>
 
   <div class="toolkit">
@@ -207,63 +216,146 @@
     and continue to improve my knowledge in.
   </p>
 
-  <div class="course-grid">
+  <div class="cc-carousel" id="course-carousel" tabindex="0" aria-label="Courses and learning carousel">
+    <div class="cc-stage" id="cc-stage">
 
-    <article class="course-card">
-      <span class="course-number">01 / FRONTEND</span>
-      <div class="course-icon">HTML</div>
-      <h3>HTML</h3>
-      <p>
-        Web page structure, semantic elements,
-        forms and accessible markup.
-      </p>
-      <span class="course-status">COURSE COMPLETED</span>
-    </article>
+      <article class="cc-card cc-theme-html" data-index="0"
+        data-title="HTML"
+        data-meta="01 / FRONTEND · Fynity Innovations LLP"
+        data-summary="Web page structure, semantic elements, forms and accessible markup."
+        data-topics="Semantic HTML5 landmarks &amp; document outline|Accessible forms, inputs &amp; ARIA attributes|SEO-friendly metadata &amp; media embedding"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">01 / FRONTEND</span>
+          <div class="cc-emblem">&lt;/&gt;</div>
+          <div class="cc-card-body">
+            <h3>HTML5</h3>
+            <p>Semantic Structure &amp; Accessibility</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
 
-    <article class="course-card">
-      <span class="course-number">02 / FRONTEND</span>
-      <div class="course-icon">CSS</div>
-      <h3>CSS</h3>
-      <p>
-        Responsive layouts, Flexbox, Grid,
-        styling and modern web design.
-      </p>
-      <span class="course-status">COURSE COMPLETED</span>
-    </article>
+      <article class="cc-card cc-theme-css" data-index="1"
+        data-title="CSS"
+        data-meta="02 / FRONTEND · Fynity Innovations LLP"
+        data-summary="Responsive layouts, Flexbox, Grid, styling and modern web design."
+        data-topics="Flexbox &amp; CSS Grid responsive architecture|Custom properties, themes &amp; fluid typography|Transitions, keyframe animations &amp; media queries"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">02 / FRONTEND</span>
+          <div class="cc-emblem">#{}</div>
+          <div class="cc-card-body">
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid &amp; Motion</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
 
-    <article class="course-card">
-      <span class="course-number">03 / PROGRAMMING</span>
-      <div class="course-icon">JS</div>
-      <h3>JavaScript</h3>
-      <p>
-        Programming fundamentals, DOM manipulation,
-        events and interactive web applications.
-      </p>
-      <span class="course-status">COURSE COMPLETED</span>
-    </article>
+      <article class="cc-card cc-theme-js" data-index="2"
+        data-title="JavaScript"
+        data-meta="03 / PROGRAMMING · Course Completed"
+        data-summary="Programming fundamentals, DOM manipulation, events and interactive web applications."
+        data-topics="ES6+ syntax, functions, arrays &amp; objects|DOM manipulation, events &amp; state updates|Async fetch, REST APIs &amp; JSON handling"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">03 / PROGRAMMING</span>
+          <div class="cc-emblem">JS</div>
+          <div class="cc-card-body">
+            <h3>JavaScript</h3>
+            <p>DOM, Events &amp; Interactive Web</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
 
-    <article class="course-card">
-      <span class="course-number">04 / BACKEND</span>
-      <div class="course-icon">DJ</div>
-      <h3>Django</h3>
-      <p>
-        Python web development, application structure,
-        routing and backend fundamentals.
-      </p>
-      <span class="course-status">COURSE COMPLETED</span>
-    </article>
+      <article class="cc-card cc-theme-python" data-index="3"
+        data-title="Python"
+        data-meta="04 / PROGRAMMING · Course Completed"
+        data-summary="Core Python programming, data structures, scripting and backend problem solving."
+        data-topics="Variables, loops, functions &amp; OOP fundamentals|Lists, dictionaries, file handling &amp; modules|Scripting, automation &amp; problem-solving logic"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">04 / PROGRAMMING</span>
+          <div class="cc-emblem">PY</div>
+          <div class="cc-card-body">
+            <h3>Python</h3>
+            <p>Core Logic, Data Structures &amp; OOP</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
 
-    <article class="course-card">
-      <span class="course-number">05 / FRONTEND FRAMEWORK</span>
-      <div class="course-icon">RE</div>
-      <h3>React JS</h3>
-      <p>
-        Component-based development, reusable UI,
-        props, state and React fundamentals.
-      </p>
-      <span class="course-status">COURSE COMPLETED</span>
-    </article>
+      <article class="cc-card cc-theme-django" data-index="4"
+        data-title="Django"
+        data-meta="05 / BACKEND · Infosys Springboard"
+        data-summary="Python web development, application structure, routing and backend fundamentals."
+        data-topics="MVT architecture, URL routing &amp; views|Django ORM models, migrations &amp; admin|Templates, forms &amp; authentication basics"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">05 / BACKEND</span>
+          <div class="cc-emblem">DJ</div>
+          <div class="cc-card-body">
+            <h3>Django</h3>
+            <p>Python Web &amp; Backend Routing</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
 
+      <article class="cc-card cc-theme-react" data-index="5"
+        data-title="React JS"
+        data-meta="06 / FRAMEWORK · Infosys Springboard"
+        data-summary="Component-based development, reusable UI, props, state and React fundamentals."
+        data-topics="Reusable JSX components &amp; unidirectional props|Hooks (useState, useEffect) &amp; UI state|Conditional rendering &amp; list keys"
+        data-link-label="See Projects ↘"
+        data-link-href="#work">
+        <div class="cc-poster">
+          <span class="cc-badge">06 / FRAMEWORK</span>
+          <div class="cc-emblem">⚛</div>
+          <div class="cc-card-body">
+            <h3>React JS</h3>
+            <p>Components, Props &amp; State</p>
+          </div>
+          <button type="button" class="cc-cta">▶ View Details</button>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="cc-info">
+      <h3 class="cc-active-title" id="cc-active-title">JavaScript</h3>
+      <p class="cc-active-meta" id="cc-active-meta">03 / PROGRAMMING · Course Completed</p>
+    </div>
+
+    <div class="cc-dock" role="group" aria-label="Course carousel controls">
+      <span class="cc-counter" id="cc-counter">03 / 06</span>
+      <span class="cc-divider" aria-hidden="true"></span>
+      <button type="button" class="cc-nav-btn" id="cc-prev" aria-label="Previous course">‹</button>
+      <button type="button" class="cc-play-btn" id="cc-play" aria-label="Play carousel" aria-pressed="false">▶</button>
+      <button type="button" class="cc-nav-btn" id="cc-next" aria-label="Next course">›</button>
+    </div>
+
+    <p class="cc-helper">Drag to explore or ← → to browse</p>
+
+    <div class="cc-drawer" id="cc-drawer" aria-hidden="true">
+      <div class="cc-drawer-inner">
+        <div class="cc-drawer-card">
+          <p class="cc-drawer-summary" id="cc-drawer-summary"></p>
+          <ul class="cc-drawer-topics" id="cc-drawer-topics"></ul>
+          <div class="cc-drawer-foot">
+            <span class="course-status">COURSE COMPLETED</span>
+            <a href="#work" id="cc-drawer-link">See Projects ↘</a>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
 </section>
@@ -280,7 +372,8 @@
     Some of the websites and applications I have worked on.
   </p>
 
-  <article class="project">
+  <div class="scroll-stack" id="selected-work-stack">
+  <article class="project scroll-stack-card">
 
     <div class="project-visual">
       <span>PROJECT / 01</span>
@@ -301,46 +394,18 @@
         <li>CSS</li>
         <li>JavaScript</li>
       </ul>
-      <a href="https://github.com/Gsomeshkumar" target="_blank">
+      <a href="https://github.com/Giri5908" target="_blank">
         GitHub ↗
       </a>
     </div>
 
   </article>
 
-  <article class="project project-reverse">
+  <article class="project project-reverse scroll-stack-card">
 
     <div class="project-visual">
       <span>PROJECT / 02</span>
       <strong>02</strong>
-      <small>ONLINE SHOPPING</small>
-    </div>
-
-    <div class="project-copy">
-      <p class="overline">E-COMMERCE</p>
-      <h3>E-commerce Websites</h3>
-      <p>
-        E-commerce website projects focused on
-        product presentation and user-friendly
-        online shopping experiences.
-      </p>
-      <ul class="project-tech">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-      </ul>
-      <a href="https://github.com/Gsomeshkumar" target="_blank">
-        GitHub ↗
-      </a>
-    </div>
-
-  </article>
-
-  <article class="project">
-
-    <div class="project-visual">
-      <span>PROJECT / 03</span>
-      <strong>03</strong>
       <small>HEALTHCARE WEBSITE</small>
     </div>
 
@@ -357,68 +422,124 @@
         <li>CSS</li>
         <li>JavaScript</li>
       </ul>
-      <a href="https://github.com/Gsomeshkumar" target="_blank">
+      <a href="https://github.com/Giri5908" target="_blank">
         GitHub ↗
       </a>
     </div>
 
   </article>
 
-  <article class="project project-reverse">
+  <article class="project scroll-stack-card">
 
-    <div class="project-visual">
+    <div class="project-visual project-visual--image">
+      <img class="project-image" src="image/moto.png" alt="Apex Moto Gallery motorcycle showcase homepage">
+      <span>PROJECT / 03</span>
+      <strong>03</strong>
+      <small>MOTO GALLERY</small>
+    </div>
+
+    <div class="project-copy">
+      <p class="overline">SHOWCASE APPLICATION</p>
+      <h3>Apex Moto Gallery</h3>
+      <p>
+        A curated motorcycle showcase web application
+        featuring interactive galleries and
+        motion-driven presentation.
+      </p>
+      <ul class="project-tech">
+        <li>React</li>
+        <li>TypeScript</li>
+        <li>Tailwind CSS</li>
+      </ul>
+      <a href="https://github.com/Giri5908/apex-moto-gallery" target="_blank">
+        GitHub ↗
+      </a>
+    </div>
+
+  </article>
+
+  <article class="project project-reverse scroll-stack-card">
+
+    <div class="project-visual project-visual--image">
+      <img class="project-image" src="image/food%20share.png" alt="FoodShare website homepage showing its food donation platform">
       <span>PROJECT / 04</span>
       <strong>04</strong>
-      <small>AGENCY WEBSITE</small>
+      <small>FOOD SHARE</small>
     </div>
 
     <div class="project-copy">
-      <p class="overline">BUSINESS WEBSITE</p>
-      <h3>Agency Website</h3>
+      <p class="overline">COMMUNITY PLATFORM</p>
+      <h3>Food Share</h3>
       <p>
-        A website project for presenting agency
-        services, business information and
-        online presence.
+        A food donation and distribution platform
+        connecting donors, NGOs and volunteers
+        with delivery tracking.
       </p>
       <ul class="project-tech">
         <li>HTML</li>
         <li>CSS</li>
         <li>JavaScript</li>
+        <li>Node.js</li>
       </ul>
-      <a href="https://github.com/Gsomeshkumar" target="_blank">
+      <a href="https://github.com/Giri5908/food-share" target="_blank">
         GitHub ↗
       </a>
     </div>
 
   </article>
 
-  <article class="project">
+  <article class="project scroll-stack-card">
 
-    <div class="project-visual">
+    <div class="project-visual project-visual--image">
+      <img class="project-image" src="image/User%20attachment.png" alt="Gramasetu transit guide showing bus routes and passenger tools">
       <span>PROJECT / 05</span>
       <strong>05</strong>
-      <small>BUS TRANSPORT</small>
+      <small>TRANSIT GUIDE</small>
     </div>
 
     <div class="project-copy">
-      <p class="overline">TRANSPORT WEBSITE</p>
-      <h3>Bus Transport Website</h3>
+      <p class="overline">PASSENGER GUIDE</p>
+      <h3>Gramasetu</h3>
       <p>
-        A bus transport website project focused
-        on displaying transport-related information
-        and services.
+        A walk-up passenger transit guide built with
+        React and backed by a Node.js HTTP API
+        and Supabase.
       </p>
       <ul class="project-tech">
-        <li>HTML</li>
-        <li>CSS</li>
+        <li>React</li>
         <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>Supabase</li>
       </ul>
-      <a href="https://github.com/Gsomeshkumar" target="_blank">
+      <a href="https://github.com/Giri5908/Gramasetu" target="_blank">
         GitHub ↗
       </a>
     </div>
 
   </article>
+
+  <article class="project project-reverse scroll-stack-card">
+
+    <div class="project-visual project-visual--image">
+      <img class="project-image" src="image/smart%20krushi.png" alt="Smart Krushi farming dashboard with weather, crop planning, and farm tools">
+      <span>PROJECT / 06</span>
+      <strong>06</strong>
+      <small>SMART KRUSHI</small>
+    </div>
+
+    <div class="project-copy">
+      <p class="overline">AGRICULTURE DASHBOARD</p>
+      <h3>Smart Krushi</h3>
+      <p>
+        A farming workspace bringing weather updates,
+        crop planning, farm calculations and government
+        schemes together in one place.
+      </p>
+    </div>
+
+  </article>
+
+  </div>
 
 </section>
 
@@ -434,36 +555,18 @@
     Professional learning and certifications.
   </p>
 
-  <div class="certificate-grid">
-
-    <article class="certificate">
-      <span>01 / CERTIFICATE</span>
-      <h3>HTML</h3>
-      <p>Fynity Innovations LLP</p>
-      <a href="image/certificate-html.jpg" target="_blank" rel="noopener" aria-label="View HTML certificate (opens in a new tab)">View Certificate ↗</a>
-    </article>
-
-    <article class="certificate">
-      <span>02 / CERTIFICATE</span>
-      <h3>CSS</h3>
-      <p>Fynity Innovations LLP</p>
-      <a href="image/certificate-css.jpg" target="_blank" rel="noopener" aria-label="View CSS certificate (opens in a new tab)">View Certificate ↗</a>
-    </article>
-
-    <article class="certificate">
-      <span>03 / CERTIFICATE</span>
-      <h3>Mastering Django Web Development</h3>
-      <p>Infosys Springboard</p>
-      <a href="image/certificate-django.jpg" target="_blank" rel="noopener" aria-label="View Django certificate (opens in a new tab)">View Certificate ↗</a>
-    </article>
-
-    <article class="certificate">
-      <span>04 / CERTIFICATE</span>
-      <h3>ReactJS</h3>
-      <p>Infosys Springboard</p>
-      <a href="image/certificate-react.jpg" target="_blank" rel="noopener" aria-label="View ReactJS certificate (opens in a new tab)">View Certificate ↗</a>
-    </article>
-
+  <div class="certificate-folder-wrap">
+    <div
+      class="ffl-root"
+      id="certificate-folder"
+      data-title="File 01"
+      data-subtitle="Verified Certifications"
+      data-line="Giri Prasad · 2026"
+      data-footer="Click to inspect"
+      data-wordmark="Folio"
+      data-open-label="Open certificate folder"
+      data-close-label="Close certificate folder"
+    ></div>
   </div>
 
 </section>
@@ -500,20 +603,43 @@
 
 </main>
 
-<footer class="footer">
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-about">
+        <a class="footer-brand" href="#home" aria-label="Giri Prasad Mamidi, back to home">
+          <span class="footer-brand-mark" aria-hidden="true">G</span>
+          <span class="footer-brand-copy">
+            <strong>Giri Prasad Mamidi</strong>
+            <small>Forward Deployed Engineer</small>
+          </span>
+        </a>
+        <p>Building practical software and useful digital experiences for real-world problems.</p>
+        <a class="footer-email" href="mailto:giriprasadmamidi@gmail.com">giriprasadmamidi@gmail.com ↗</a>
+      </div>
 
-  <div class="social-links">
-    <a href="https://github.com/Giri5908"
-       target="_blank">GitHub ↗</a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <a href="#about">About</a>
+        <a href="#work">Selected Work</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-    <a href="https://www.linkedin.com/in/giri-prasad-mamidi-bbbb1a450/"
-       target="_blank">LinkedIn ↗</a>
+      <div class="footer-connect">
+        <h2>Connect</h2>
+        <a href="https://github.com/Giri5908" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/giri-prasad-mamidi-bbbb1a450/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="tel:+918639735182">+91 86397 35182</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Giri Prasad Mamidi</span>
+      <span>Designed &amp; built with care</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
   </div>
-
-  <span>Designed & Built by Giri Prasad Mamidi</span>
-
-  <a href="#home">Back to top ↑</a>
-
 </footer>
 
 </body>
